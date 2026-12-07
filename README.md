@@ -1,38 +1,31 @@
-# 🚀 Portfólio Profissional - Desenvolvimento Web & TI
+# Portfólio profissional — José Idelfonso Xavier Firmino
 
-Seja bem-vindo ao meu repositório de apresentação profissional. Este projeto foi desenvolvido para demonstrar minhas competências técnicas na construção de páginas web responsivas, estruturação de código limpo e publicação contínua via GitHub Pages, consolidando minha formação em Análise e Desenvolvimento de Sistemas.
+Página pessoal de apresentação de José Idelfonso Xavier Firmino, motorista de ônibus em transição para tecnologia e formado em Análise e Desenvolvimento de Sistemas. O site reúne uma breve apresentação, projetos, habilidades e contato.
 
-🌐 **Acesse o projeto online:** [Clique aqui para visualizar](https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/)
+## Demonstração
 
----
+- Portfólio online: https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/
 
-### 🛠️ Tecnologias Utilizadas
+## Tecnologias
 
-* **HTML5:** Estruturação semântica e acessível.
-* **CSS3:** Estilização moderna, variáveis e layout responsivo.
-* **GitHub Pages:** Hospedagem e deploy contínuo da aplicação.
-* **JavaScript (ES6+):** Manipulação de DOM para alternância dinâmica de tema (Dark Mode) com persistência de estado via `localStorage`.
+HTML5 · CSS3 · JavaScript · GitHub Pages
 
----
+O projeto é formado por uma única página (`index.html`), com estilos e script no próprio arquivo.
 
-### 🎯 Objetivo do Projeto
+## Funcionalidades
 
-Este projeto consolida os conhecimentos fundamentais adquiridos em Desenvolvimento Web, focando em:
-- Criação de interfaces limpas e objetivas.
-- Boas práticas de versionamento de código com Git/GitHub.
-- Publicação de aplicações estáticas no ambiente web.
+- Navegação por âncoras para as seções Início, Sobre, Projetos, Habilidades e Contato.
+- Alternância entre tema claro e escuro com JavaScript (`data-theme`).
+- Layout responsivo, com ajuste para telas menores via media query.
+- Variáveis CSS para as cores dos temas.
 
----
+## Como abrir
 
-### 👤 Autor
+Abra o arquivo `index.html` em um navegador ou acesse o link de demonstração acima. Não há etapa de build nem dependências para instalar.
 
-**José Idelfonso Xavier Firmino**
-- Foco: Análise e Desenvolvimento de Sistemas | Dev Web & Infraestrutura de Redes
+## Autor
 
----
+José Idelfonso Xavier Firmino — motorista de ônibus em transição para tecnologia.
 
-### 🚀 Funcionalidades
-
-- **Layout Responsivo:** Adaptado para dispositivos móveis e desktop.
-- **Modo Escuro (Dark Mode):** Alternância de tema em tempo real utilizando JavaScript.
-- 
+- Portfólio: https://josefirmino6637-bit.github.io/meu-primeiro-projeto-web/
+- LinkedIn: https://www.linkedin.com/in/jose-firmino-157981337
