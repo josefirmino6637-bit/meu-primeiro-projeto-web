@@ -10,11 +10,10 @@ Não tenho experiência profissional anterior em tecnologia. Minha experiência 
 
 ## Projetos
 
-- [Controle-de-estoque](https://github.com/josefirmino6637-bit/Controle-de-estoque) — sistema de cadastro e controle de estoque.
-- [guias-de-suporte-ti](https://github.com/josefirmino6637-bit/guias-de-suporte-ti) — guias práticos de suporte técnico e infraestrutura de TI.
-- [quiz-tech](https://github.com/josefirmino6637-bit/quiz-tech) — quiz interativo de tecnologia em HTML, CSS e JavaScript.
-- [automacao-relatorios-vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas) — automação em Node.js e ExcelJS que lê um CSV de vendas, valida os registros e gera uma planilha Excel formatada com resumo, vendas detalhadas e agrupamentos por categoria e produto; inclui dados fictícios de exemplo e testes automatizados.
-- SmartDriveStore — projeto citado com Firebase Authentication/Firestore; sem link de repositório ou demonstração nesta página.
+- [Automação de relatórios de vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas) — automação em Node.js e ExcelJS que lê um CSV de vendas, valida os registros e gera uma planilha Excel formatada com resumo, vendas detalhadas e agrupamentos por categoria e produto; inclui dados fictícios de exemplo e testes automatizados.
+- [Controle de estoque](https://github.com/josefirmino6637-bit/Controle-de-estoque) — sistema de cadastro e controle de estoque.
+- [Guias de suporte de TI](https://github.com/josefirmino6637-bit/guias-de-suporte-ti) — guias práticos de suporte técnico e infraestrutura de TI.
+- [Quiz de tecnologia](https://github.com/josefirmino6637-bit/quiz-tech) — quiz interativo de tecnologia em HTML, CSS e JavaScript.
 
 ## Tecnologias
 
