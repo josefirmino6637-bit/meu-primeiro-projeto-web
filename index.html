@@ -1,249 +1,193 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>José Idelfonso | Desenvolvedor & Analista de TI</title>
-    <style>
-        :root {
-            --bg-color: #f4f6f9;
-            --card-bg: #ffffff;
-            --text-color: #333333;
-            --primary-color: #0f172a;
-            --accent-color: #2563eb;
-            --border-color: #e2e8f0;
-            --tag-bg: #eff6ff;
-            --tag-text: #1e40af;
-        }
-
-        [data-theme="dark"] {
-            --bg-color: #0f172a;
-            --card-bg: #1e293b;
-            --text-color: #f8fafc;
-            --primary-color: #f8fafc;
-            --accent-color: #38bdf8;
-            --border-color: #334155;
-            --tag-bg: #0369a1;
-            --tag-text: #e0f2fe;
-        }
-
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            transition: background-color 0.3s, color 0.3s;
-        }
-
-        body {
-            background-color: var(--bg-color);
-            color: var(--text-color);
-            line-height: 1.6;
-            padding: 20px;
-        }
-
-        .container {
-            max-width: 800px;
-            margin: 0 auto;
-        }
-
-        header {
-            background-color: var(--card-bg);
-            padding: 30px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            display: flex;
-            justify-content: space-between;
-            align-items: flex-start;
-            margin-bottom: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        h1 {
-            font-size: 1.8rem;
-            color: var(--primary-color);
-            margin-bottom: 5px;
-        }
-
-        .subtitle {
-            font-size: 1rem;
-            color: var(--accent-color);
-            font-weight: 600;
-        }
-
-        .theme-btn {
-            background: var(--accent-color);
-            color: white;
-            border: none;
-            padding: 8px 14px;
-            border-radius: 6px;
-            cursor: pointer;
-            font-size: 0.9rem;
-            font-weight: 600;
-        }
-
-        section {
-            background-color: var(--card-bg);
-            padding: 25px;
-            border-radius: 12px;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
-            margin-bottom: 20px;
-            border: 1px solid var(--border-color);
-        }
-
-        h2 {
-            font-size: 1.3rem;
-            color: var(--primary-color);
-            margin-bottom: 15px;
-            border-bottom: 2px solid var(--accent-color);
-            padding-bottom: 5px;
-        }
-
-        p {
-            margin-bottom: 12px;
-            font-size: 0.95rem;
-        }
-
-        .skills-grid {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 8px;
-            margin-top: 10px;
-        }
-
-        .tag {
-            background-color: var(--tag-bg);
-            color: var(--tag-text);
-            padding: 6px 12px;
-            border-radius: 20px;
-            font-size: 0.85rem;
-            font-weight: 600;
-        }
-
-        .project-item, .exp-item {
-            margin-bottom: 20px;
-        }
-
-        .project-item:last-child, .exp-item:last-child {
-            margin-bottom: 0;
-        }
-
-        .project-title {
-            font-weight: bold;
-            color: var(--primary-color);
-            font-size: 1.05rem;
-        }
-
-        .project-link {
-            color: var(--accent-color);
-            text-decoration: none;
-            font-weight: 600;
-            display: inline-block;
-            margin-top: 4px;
-        }
-
-        .project-link:hover {
-            text-decoration: underline;
-        }
-
-        ul {
-            padding-left: 20px;
-            margin-top: 5px;
-        }
-
-        li {
-            margin-bottom: 5px;
-            font-size: 0.9rem;
-        }
-
-        footer {
-            text-align: center;
-            font-size: 0.85rem;
-            color: var(--text-color);
-            opacity: 0.8;
-            margin-top: 30px;
-        }
-    </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Portfólio de José Idelfonso Xavier Firmino, motorista de ônibus em transição para tecnologia, buscando a primeira oportunidade em Suporte Técnico, Infraestrutura de TI ou Desenvolvimento Web.">
+<title>José Idelfonso Firmino | Transição para Tecnologia</title>
+<style>
+:root{--bg:#f4f6f9;--card:#ffffff;--text:#1f2937;--muted:#4b5563;--primary:#0f172a;--accent:#2563eb;--accent-dark:#1d4ed8;--border:#dbe3ee;--tag-bg:#eff6ff;--tag-text:#1e40af;--shadow:0 10px 24px rgba(15,23,42,.08)}
+[data-theme="dark"]{--bg:#0f172a;--card:#1e293b;--text:#f8fafc;--muted:#cbd5e1;--primary:#f8fafc;--accent:#38bdf8;--accent-dark:#7dd3fc;--border:#334155;--tag-bg:#0c4a6e;--tag-text:#e0f2fe;--shadow:0 10px 24px rgba(0,0,0,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--text);line-height:1.65}
+a{color:var(--accent-dark)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--accent);color:#fff;padding:.7rem 1rem;z-index:20}
+.skip-link:focus{left:1rem;top:1rem}
+.container{width:min(1100px,92%);margin:0 auto}
+header.topo{background:var(--card);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.topo-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0;flex-wrap:wrap}
+.marca{font-weight:800;color:var(--primary);text-decoration:none;font-size:1.05rem}
+nav.principal{display:flex;gap:1rem;flex-wrap:wrap;align-items:center}
+nav.principal a{color:var(--muted);text-decoration:none;font-weight:600}
+nav.principal a:hover{color:var(--accent-dark);text-decoration:underline}
+#theme-toggle{background:var(--accent);color:#fff;border:0;border-radius:999px;padding:.55rem 1rem;font-weight:700;cursor:pointer;font-size:.95rem}
+#theme-toggle:hover{background:var(--accent-dark)}
+.hero{padding:3.5rem 0 2rem;text-align:center}
+.hero h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.15;color:var(--primary);margin-bottom:.6rem}
+.hero .identidade{font-size:clamp(1.15rem,3vw,1.5rem);font-weight:700;color:var(--accent-dark);margin-bottom:1rem}
+.hero p{max-width:760px;margin:0 auto 1rem;color:var(--muted);font-size:1.05rem}
+.botoes{display:flex;gap:.8rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:.8rem 1.4rem;border-radius:10px}
+.btn:hover{background:var(--accent-dark)}
+.btn.secundario{background:transparent;color:var(--accent-dark);border:2px solid var(--accent)}
+section{padding:2.2rem 0}
+h2{font-size:clamp(1.5rem,4vw,2rem);color:var(--primary);margin-bottom:1rem}
+.cartao{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:1.5rem;box-shadow:var(--shadow)}
+.grade{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1.2rem}
+.grade-projetos{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.2rem}
+.projeto{display:flex;flex-direction:column;gap:.6rem}
+.projeto h3{color:var(--primary);font-size:1.2rem}
+.projeto p{color:var(--muted)}
+.projeto a{font-weight:700;margin-top:auto}
+.selo{display:inline-block;background:var(--tag-bg);color:var(--tag-text);font-weight:700;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;width:fit-content}
+.etiquetas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
+.etiqueta{background:var(--tag-bg);color:var(--tag-text);font-weight:600;font-size:.9rem;padding:.35rem .75rem;border-radius:999px}
+ul{padding-left:1.3rem;color:var(--muted)}
+li{margin-bottom:.45rem}
+strong{color:var(--primary)}
+.contato-lista{list-style:none;padding:0;display:grid;gap:.8rem}
+.contato-lista a{font-weight:700;word-break:break-word}
+footer{border-top:1px solid var(--border);background:var(--card);padding:1.5rem 0;text-align:center;color:var(--muted)}
+@media(max-width:640px){.hero{padding-top:2.4rem}.topo-inner{justify-content:center;text-align:center}nav.principal{justify-content:center}.botoes .btn{width:100%;text-align:center}section{padding:1.6rem 0}}
+</style>
 </head>
-<body data-theme="light">
-
-    <div class="container">
-        <header>
-            <div>
-                <h1>José Idelfonso Xavier Firmino</h1>
-                <div class="subtitle">Análise e Desenvolvimento de Sistemas | Dev Web & Infraestrutura</div>
-            </div>
-            <button class="theme-btn" onclick="toggleTheme()">🌓 Tema</button>
-        </header>
-
-        <section>
-            <h2>Sobre Mim</h2>
-            <p>Profissional formado em Análise e Desenvolvimento de Sistemas, unindo sólida base técnica em desenvolvimento web e infraestrutura de redes ao rigor operacional e à tomada de decisão sob pressão adquiridos em ambientes corporativos complexos.</p>
-            <p>Foco em entregar código limpo, automação de processos e soluções robustas que conectam a necessidade do negócio à eficiência técnica.</p>
-        </section>
-
-        <section>
-            <h2>Competências Técnicas</h2>
-            <div class="skills-grid">
-                <span class="tag">HTML5 / CSS3</span>
-                <span class="tag">JavaScript (ES6+)</span>
-                <span class="tag">Banco de Dados / SQL</span>
-                <span class="tag">Redes & DHCP</span>
-                <span class="tag">Windows Server</span>
-                <span class="tag">Git & GitHub</span>
-                <span class="tag">Hardware & Suporte</span>
-                <span class="tag">Resolução de Problemas</span>
-            </div>
-        </section>
-
-        <section>
-            <h2>Projetos em Destaque</h2>
-            
-            <div class="project-item">
-                <div class="project-title">Portal de Portfólio Profissional</div>
-                <p>Aplicação web responsiva desenvolvida com foco em performance, acessibilidade e experiência do usuário, contando com sistema nativo de Dark Mode persistente via <code>localStorage</code>.</p>
-                <a href="https://github.com/josefirmino6637-bit" class="project-link" target="_blank">Ver Repositório no GitHub &rarr;</a>
-            </div>
-
-            <div class="project-item" style="margin-top: 20px;">
-                <div class="project-title">Sistema de Gestão e Formulários Dinâmicos</div>
-                <p>Estruturação de lógica front-end com validação de dados em tempo real e integração com conceitos de manipulação de DOM e persistência local.</p>
-                <a href="https://github.com/josefirmino6637-bit" class="project-link" target="_blank">Explorar Projetos &rarr;</a>
-            </div>
-        </section>
-
-        <section>
-            <h2>Experiência Profissional</h2>
-            
-            <div class="exp-item">
-                <div class="project-title">Empresa de Ônibus Vila Galvão — Motorista</div>
-                <div style="font-size: 0.85rem; opacity: 0.8; margin-bottom: 5px;">2009 – Presente</div>
-                <ul>
-                    <li>Gestão de rotinas críticas sob alta pressão, garantindo cumprimento rigoroso de prazos, procedimentos de segurança e normas do transporte urbano.</li>
-                    <li>Atendimento direto ao público, exigindo comunicação clara, empatia e resolução imediata de imprevistos operacionais.</li>
-                </ul>
-            </div>
-        </section>
-
-        <section>
-            <h2>Contato</h2>
-            <p>📧 E-mail: <a href="mailto:josefirmino1989@outlook.com" style="color: var(--accent-color);">josefirmino1989@outlook.com</a></p>
-            <p>💼 LinkedIn: <a href="https://linkedin.com/in/jose-firmino-157981337" target="_blank" style="color: var(--accent-color);">/in/jose-firmino-157981337</a></p>
-            <p>🐙 GitHub: <a href="https://github.com/josefirmino6637-bit" target="_blank" style="color: var(--accent-color);">github.com/josefirmino6637-bit</a></p>
-        </section>
-
-        <footer>
-            <p>&copy; 2026 José Idelfonso Xavier Firmino. Todos os direitos reservados.</p>
-        </footer>
-    </div>
-
-    <script>
-        function toggleTheme() {
-            const body = document.body;
-            const currentTheme = body.getAttribute('data-theme');
-            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
-            body.setAttribute('data-theme', newTheme);
-        }
-    </script>
+<body>
+<a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
+<header class="topo">
+<div class="container topo-inner">
+<a class="marca" href="#inicio">José Idelfonso Firmino</a>
+<nav class="principal" aria-label="Navegação principal">
+<a href="#sobre">Sobre</a>
+<a href="#projetos">Projetos</a>
+<a href="#contato">Contato</a>
+<button id="theme-toggle" type="button" aria-pressed="false">Modo escuro</button>
+</nav>
+</div>
+</header>
+<main id="conteudo">
+<section class="hero" id="inicio" aria-labelledby="titulo-principal">
+<div class="container">
+<p class="selo">São Paulo-SP • Em transição para tecnologia</p>
+<h1 id="titulo-principal">José Idelfonso Xavier Firmino</h1>
+<p class="identidade">Motorista de ônibus em transição para tecnologia</p>
+<p>Formado em Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNISAN (2024–dez/2025). Atualmente trabalho como motorista na Empresa de Ônibus Vila Galvão desde 2009 e busco minha primeira oportunidade profissional em tecnologia.</p>
+<div class="botoes">
+<a class="btn" href="#projetos">Ver projetos</a>
+<a class="btn secundario" href="#contato">Entrar em contato</a>
+</div>
+</div>
+</section>
+<section id="sobre" aria-labelledby="titulo-sobre">
+<div class="container">
+<h2 id="titulo-sobre">Sobre mim e meu objetivo</h2>
+<div class="cartao">
+<p><strong>Objetivo:</strong> primeira oportunidade em <strong>Suporte Técnico</strong>, <strong>Infraestrutura de TI</strong> ou <strong>Desenvolvimento Web</strong>.</p>
+<p>Não tenho experiência profissional anterior em tecnologia. Minha experiência atual é como motorista na Empresa de Ônibus Vila Galvão, desde 2009. Estou usando essa formação e projetos pessoais para fazer uma transição responsável e gradual para a área de tecnologia.</p>
+</div>
+<div class="grade" style="margin-top:1.2rem">
+<article class="cartao">
+<h3>Formação</h3>
+<ul>
+<li>Tecnólogo em Análise e Desenvolvimento de Sistemas — UNISAN (2024–dez/2025)</li>
+</ul>
+</article>
+<article class="cartao">
+<h3>Experiência atual</h3>
+<ul>
+<li>Motorista na Empresa de Ônibus Vila Galvão, desde 2009</li>
+<li>Localização: São Paulo-SP</li>
+</ul>
+</article>
+<article class="cartao">
+<h3>Conhecimentos em formação e projetos</h3>
+<div class="etiquetas" aria-label="Conhecimentos">
+<span class="etiqueta">HTML</span>
+<span class="etiqueta">CSS</span>
+<span class="etiqueta">JavaScript</span>
+<span class="etiqueta">Git e GitHub</span>
+<span class="etiqueta">Suporte técnico</span>
+<span class="etiqueta">Infraestrutura de TI</span>
+<span class="etiqueta">Firebase Authentication/Firestore</span>
+</div>
+</article>
+</div>
+</div>
+</section>
+<section id="projetos" aria-labelledby="titulo-projetos">
+<div class="container">
+<h2 id="titulo-projetos">Projetos</h2>
+<div class="grade-projetos">
+<article class="cartao projeto">
+<h3>Controle-de-estoque</h3>
+<p>Sistema de cadastro e controle de estoque, com cadastro de produtos, organização de itens, controle de quantidades e apoio à reposição, usando JavaScript para cálculos e registros.</p>
+<a href="https://github.com/josefirmino6637-bit/Controle-de-estoque" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+</article>
+<article class="cartao projeto">
+<h3>guias-de-suporte-ti</h3>
+<p>Guias práticos de suporte técnico e infraestrutura de TI, com orientações sobre Windows, redes, hardware, impressoras, e-mail Outlook, pacote Office e boas práticas de uso.</p>
+<a href="https://github.com/josefirmino6637-bit/guias-de-suporte-ti" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+</article>
+<article class="cartao projeto">
+<h3>quiz-tech</h3>
+<p>Quiz interativo de tecnologia em HTML, CSS e JavaScript, com perguntas sobre hardware, redes, sistemas operacionais e lógica de programação, feedback imediato e pontuação.</p>
+<a href="https://github.com/josefirmino6637-bit/quiz-tech" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+</article>
+<article class="cartao projeto">
+<span class="selo">Em desenvolvimento e documentação</span>
+<h3>automacao-relatorios-vendas</h3>
+<p>Projeto em desenvolvimento e documentação, sem código publicado ainda. A proposta é organizar planilhas de vendas e gerar relatórios para apoiar decisões comerciais.</p>
+<a href="https://github.com/josefirmino6637-bit/automacao-relatorios-vendas" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+</article>
+<article class="cartao projeto">
+<h3>SmartDriveStore</h3>
+<p>Projeto citado com Firebase Authentication/Firestore. Nesta página não há link de repositório nem demonstração para este projeto.</p>
+</article>
+</div>
+</div>
+</section>
+<section id="contato" aria-labelledby="titulo-contato">
+<div class="container">
+<h2 id="titulo-contato">Contato</h2>
+<div class="cartao">
+<ul class="contato-lista">
+<li>E-mail: <a href="mailto:josefirmino1989@outlook.com">josefirmino1989@outlook.com</a></li>
+<li>LinkedIn: <a href="https://www.linkedin.com/in/jose-firmino-157981337" target="_blank" rel="noopener noreferrer">linkedin.com/in/jose-firmino-157981337</a></li>
+<li>GitHub: <a href="https://github.com/josefirmino6637-bit" target="_blank" rel="noopener noreferrer">github.com/josefirmino6637-bit</a></li>
+</ul>
+</div>
+</div>
+</section>
+</main>
+<footer>
+<div class="container">
+<p>&copy; 2025 José Idelfonso Xavier Firmino — São Paulo-SP</p>
+<p>Portfólio em HTML, CSS e JavaScript, com modo escuro persistente via localStorage.</p>
+</div>
+</footer>
+<script>
+(function(){
+var saved=null;
+try{saved=localStorage.getItem('tema-portfolio');}catch(e){}
+var prefersDark=window.matchMedia&&window.matchMedia('(prefers-color-scheme: dark)').matches;
+var theme=(saved==='dark'||saved==='light')?saved:(prefersDark?'dark':'light');
+document.documentElement.setAttribute('data-theme',theme);
+var btn=document.getElementById('theme-toggle');
+function sync(){
+if(!btn)return;
+btn.setAttribute('aria-pressed',theme==='dark'?'true':'false');
+btn.textContent=theme==='dark'?'Modo claro':'Modo escuro';
+}
+sync();
+if(btn){
+btn.addEventListener('click',function(){
+theme=theme==='dark'?'light':'dark';
+document.documentElement.setAttribute('data-theme',theme);
+try{localStorage.setItem('tema-portfolio',theme);}catch(e){}
+sync();
+});
+}
+})();
+</script>
 </body>
 </html>
