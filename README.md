@@ -10,10 +10,21 @@ Não tenho experiência profissional anterior em tecnologia. Minha experiência 
 
 ## Projetos
 
-- [Automação de relatórios de vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas) — automação em Node.js e ExcelJS que lê um CSV de vendas, valida os registros e gera uma planilha Excel formatada com resumo, vendas detalhadas e agrupamentos por categoria e produto; inclui dados fictícios de exemplo e testes automatizados.
-- [Controle de estoque](https://github.com/josefirmino6637-bit/Controle-de-estoque) — sistema de cadastro e controle de estoque.
-- [Guias de suporte de TI](https://github.com/josefirmino6637-bit/guias-de-suporte-ti) — guias práticos de suporte técnico e infraestrutura de TI.
-- [Quiz de tecnologia](https://github.com/josefirmino6637-bit/quiz-tech) — quiz interativo de tecnologia em HTML, CSS e JavaScript.
+- [Sistema de chamados de suporte de TI](https://josefirmino6637-bit.github.io/sistema-chamados-suporte-ti/) — chamados com categoria, prioridade, fluxo de status, busca, filtros e inventário. [Código](https://github.com/josefirmino6637-bit/sistema-chamados-suporte-ti)
+- [Inventário de computadores](https://josefirmino6637-bit.github.io/inventario-computadores/) — patrimônio, setor, status, alerta de garantia e CSV. [Código](https://github.com/josefirmino6637-bit/inventario-computadores)
+- [Controle de estoque](https://josefirmino6637-bit.github.io/Controle-de-estoque/) — Firebase, alerta de estoque baixo, entrada/saída com histórico, gráfico e CSV. [Código](https://github.com/josefirmino6637-bit/Controle-de-estoque)
+- [Automação de relatórios de vendas](https://github.com/josefirmino6637-bit/automacao-relatorios-vendas) — Node.js e ExcelJS, CSV para planilha Excel formatada, com testes automatizados.
+- [Quiz Tech](https://josefirmino6637-bit.github.io/quiz-tech/) — 24 perguntas de suporte e redes com explicações. [Código](https://github.com/josefirmino6637-bit/quiz-tech)
+- [Guias de suporte de TI](https://github.com/josefirmino6637-bit/guias-de-suporte-ti) — guias passo a passo de problemas reais de usuário.
+- [Guias de manutenção de hardware](https://github.com/josefirmino6637-bit/guias-manutencao-hardware) — tela de celular, barramento de LED de TV, SSD e RAM.
+
+## Experiência prática em hardware
+
+Manutenção feita em casa, com ferramentas próprias, sem bancada completa: troca de tela iPhone/Android, barramento de LED e consertos de TV, SSD em Xbox/notebook, RAM em notebook e suporte presencial (TV sem Wi-Fi restaurada).
+
+## Estudando agora
+
+Cisco Networking Academy (Conceitos Básicos de Redes e Introduction to Cybersecurity) e Fortinet Cybersecurity and Cloud Fundamentals — em andamento, ainda sem certificado.
 
 ## Tecnologias
 

@@ -39,7 +39,8 @@ h2{font-size:clamp(1.5rem,4vw,2rem);color:var(--primary);margin-bottom:1rem}
 .projeto{display:flex;flex-direction:column;gap:.6rem}
 .projeto h3{color:var(--primary);font-size:1.2rem}
 .projeto p{color:var(--muted)}
-.projeto a{font-weight:700;margin-top:auto}
+.projeto a{font-weight:700}
+.projeto .links{margin-top:auto;display:flex;gap:1rem;flex-wrap:wrap;padding-top:.4rem}
 .selo{display:inline-block;background:var(--tag-bg);color:var(--tag-text);font-weight:700;font-size:.85rem;padding:.25rem .7rem;border-radius:999px;width:fit-content}
 .etiquetas{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.8rem}
 .etiqueta{background:var(--tag-bg);color:var(--tag-text);font-weight:600;font-size:.9rem;padding:.35rem .75rem;border-radius:999px}
@@ -60,6 +61,7 @@ footer{border-top:1px solid var(--border);background:var(--card);padding:1.5rem 
 <nav class="principal" aria-label="Navegação principal">
 <a href="#sobre">Sobre</a>
 <a href="#projetos">Projetos</a>
+<a href="#hardware">Hardware</a>
 <a href="#contato">Contato</a>
 <button id="theme-toggle" type="button" aria-pressed="false">Modo escuro</button>
 </nav>
@@ -90,6 +92,7 @@ footer{border-top:1px solid var(--border);background:var(--card);padding:1.5rem 
 <h3>Formação</h3>
 <ul>
 <li>Tecnólogo em Análise e Desenvolvimento de Sistemas — UNISAN (2024–dez/2025)</li>
+<li>Estudando agora: Cisco Networking Academy (Conceitos Básicos de Redes e Introduction to Cybersecurity) e Fortinet Cybersecurity and Cloud Fundamentals — em andamento, ainda sem certificado</li>
 </ul>
 </article>
 <article class="cartao">
@@ -113,6 +116,7 @@ footer{border-top:1px solid var(--border);background:var(--card);padding:1.5rem 
 <span class="etiqueta">Windows Server</span>
 <span class="etiqueta">Redes de computadores</span>
 <span class="etiqueta">Firebase Authentication/Firestore</span>
+<span class="etiqueta">Manutenção de hardware</span>
 </div>
 </article>
 </div>
@@ -123,26 +127,60 @@ footer{border-top:1px solid var(--border);background:var(--card);padding:1.5rem 
 <h2 id="titulo-projetos">Projetos</h2>
 <div class="grade-projetos">
 <article class="cartao projeto">
-<span class="selo">Projeto funcionando</span>
-<h3>Automação de relatórios de vendas</h3>
-<p>Automação em Node.js e ExcelJS que lê um arquivo CSV de vendas, valida os registros e gera uma planilha Excel formatada com resumo, vendas detalhadas e agrupamentos por categoria e produto. Inclui dados fictícios de exemplo e testes automatizados.</p>
-<a href="https://github.com/josefirmino6637-bit/automacao-relatorios-vendas" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+<span class="selo">Demonstração online</span>
+<h3>Sistema de chamados de suporte de TI</h3>
+<p>Registro de chamados com categoria, prioridade e fluxo aberto → em atendimento → resolvido, busca, filtros, painel de resumo e inventário de equipamentos. HTML, CSS e JavaScript.</p>
+<div class="links"><a href="https://josefirmino6637-bit.github.io/sistema-chamados-suporte-ti/" target="_blank" rel="noopener noreferrer">Ver demonstração</a><a href="https://github.com/josefirmino6637-bit/sistema-chamados-suporte-ti" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
 </article>
 <article class="cartao projeto">
-<h3>Controle de estoque</h3>
-<p>Sistema de cadastro e controle de estoque, com cadastro de produtos, organização de itens, controle de quantidades e apoio à reposição, usando JavaScript para cálculos e registros.</p>
-<a href="https://github.com/josefirmino6637-bit/Controle-de-estoque" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+<span class="selo">Demonstração online</span>
+<h3>Inventário de computadores</h3>
+<p>Cadastro de equipamentos com patrimônio, responsável, setor e status, busca e filtros, alerta de garantia vencendo e exportação em planilha CSV.</p>
+<div class="links"><a href="https://josefirmino6637-bit.github.io/inventario-computadores/" target="_blank" rel="noopener noreferrer">Ver demonstração</a><a href="https://github.com/josefirmino6637-bit/inventario-computadores" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
+</article>
+<article class="cartao projeto">
+<span class="selo">Demonstração online</span>
+<h3>Controle de estoque com Firebase</h3>
+<p>Login de operador, busca e filtro por categoria, alerta de estoque baixo, entrada e saída com histórico, gráfico por categoria, margem de lucro e exportação CSV. Firebase Authentication e Firestore.</p>
+<div class="links"><a href="https://josefirmino6637-bit.github.io/Controle-de-estoque/" target="_blank" rel="noopener noreferrer">Ver demonstração</a><a href="https://github.com/josefirmino6637-bit/Controle-de-estoque" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
+</article>
+<article class="cartao projeto">
+<span class="selo">Projeto funcionando</span>
+<h3>Automação de relatórios de vendas</h3>
+<p>Automação em Node.js e ExcelJS que lê um CSV de vendas, valida os registros e gera planilha Excel formatada com resumo e agrupamentos. Dados fictícios e testes automatizados.</p>
+<div class="links"><a href="https://github.com/josefirmino6637-bit/automacao-relatorios-vendas" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
+</article>
+<article class="cartao projeto">
+<span class="selo">Demonstração online</span>
+<h3>Quiz Tech</h3>
+<p>Quiz de suporte de TI e redes com 24 perguntas, explicação de cada resposta, perguntas embaralhadas e pontuação final.</p>
+<div class="links"><a href="https://josefirmino6637-bit.github.io/quiz-tech/" target="_blank" rel="noopener noreferrer">Ver demonstração</a><a href="https://github.com/josefirmino6637-bit/quiz-tech" target="_blank" rel="noopener noreferrer">Código no GitHub</a></div>
 </article>
 <article class="cartao projeto">
 <h3>Guias de suporte de TI</h3>
-<p>Guias práticos de suporte técnico e infraestrutura de TI, com orientações sobre Windows, redes, hardware, impressoras, e-mail Outlook, pacote Office e boas práticas de uso.</p>
-<a href="https://github.com/josefirmino6637-bit/guias-de-suporte-ti" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+<p>Guias passo a passo de problemas reais de usuário: computador lento, sem Wi-Fi, impressora, primeiro acesso e senha, tela azul e backup.</p>
+<div class="links"><a href="https://github.com/josefirmino6637-bit/guias-de-suporte-ti" target="_blank" rel="noopener noreferrer">Ver guias no GitHub</a></div>
 </article>
 <article class="cartao projeto">
-<h3>Quiz de tecnologia</h3>
-<p>Quiz interativo de tecnologia em HTML, CSS e JavaScript, com perguntas sobre hardware, redes, sistemas operacionais e lógica de programação, feedback imediato e pontuação.</p>
-<a href="https://github.com/josefirmino6637-bit/quiz-tech" target="_blank" rel="noopener noreferrer">Ver repositório no GitHub</a>
+<h3>Guias de manutenção de hardware</h3>
+<p>Guias práticos do que já faço: troca de tela de celular, barramento de LED de TV, SSD e RAM em notebook, SSD em Xbox e TV sem Wi-Fi.</p>
+<div class="links"><a href="https://github.com/josefirmino6637-bit/guias-manutencao-hardware" target="_blank" rel="noopener noreferrer">Ver guias no GitHub</a></div>
 </article>
+</div>
+</div>
+</section>
+<section id="hardware" aria-labelledby="titulo-hardware">
+<div class="container">
+<h2 id="titulo-hardware">Experiência prática em hardware e manutenção</h2>
+<div class="cartao">
+<p>Faço manutenção em casa, com as ferramentas que tenho, sem bancada completa de assistência técnica:</p>
+<ul style="margin-top:.6rem">
+<li>Troca de tela de celular iPhone e Android</li>
+<li>Troca de barramento de LED e consertos de TV</li>
+<li>Instalação de SSD em Xbox e em notebook, e upgrade de memória RAM</li>
+<li>Suporte presencial: TV que não conectava no Wi-Fi, restaurei o sistema e voltou ao normal</li>
+<li>Trabalhos de software e sistemas</li>
+</ul>
 </div>
 </div>
 </section>
