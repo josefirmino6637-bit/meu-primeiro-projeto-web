@@ -23,10 +23,6 @@ Não tenho experiência profissional anterior em tecnologia. Minha experiência 
 
 Manutenção feita em casa, com ferramentas próprias, sem bancada completa: troca de tela iPhone/Android, barramento de LED e consertos de TV, SSD em Xbox/notebook, RAM em notebook e suporte presencial (TV sem Wi-Fi restaurada).
 
-## Estudando agora
-
-Cisco Networking Academy (Conceitos Básicos de Redes e Introduction to Cybersecurity) e Fortinet Cybersecurity and Cloud Fundamentals — em andamento, ainda sem certificado.
-
 ## Tecnologias
 
 HTML5 · CSS3 · JavaScript · GitHub Pages
