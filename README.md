@@ -1,5 +1,7 @@
 # Portfólio profissional — José Idelfonso Xavier Firmino
 
+![Tela do projeto](print-tela.png)
+
 Página pessoal de apresentação de José Idelfonso Xavier Firmino, motorista de ônibus em transição para tecnologia, formado em Tecnólogo em Análise e Desenvolvimento de Sistemas pela UNISAN (2024–dez/2025).
 
 Não tenho experiência profissional anterior em tecnologia. Minha experiência atual é como motorista na Empresa de Ônibus Vila Galvão, em Guarulhos-SP, desde 2009. Busco minha primeira oportunidade em Suporte Técnico, Infraestrutura de TI ou Desenvolvimento Web. Localização pessoal: São Paulo-SP.
